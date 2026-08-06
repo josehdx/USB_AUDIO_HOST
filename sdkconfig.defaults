@@ -1,0 +1,7 @@
+# Increase USB Host Control Transfer buffer for large UAC descriptors (Fixes E 7854)
+CONFIG_USB_HOST_CONTROL_TRANSFER_MAX_SIZE=4096
+CONFIG_USB_HOST_MAX_INTERFACES=20
+
+# Required for FreeRTOS and Arduino compatibility in ESP-IDF 5.1+
+CONFIG_AUTOSTART_ARDUINO=y
+CONFIG_FREERTOS_HZ=1000
